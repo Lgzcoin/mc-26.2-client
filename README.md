@@ -6,8 +6,8 @@
 
 到 [Releases](https://github.com/Lgzcoin/mc-26.2-client/releases) 下载：
 
-- `MC26.2-PCL-client-1.0.2.zip`
-- `MC26.2-PCL-client-1.0.2.zip.sha256`（校验用）
+- `MC26.2-PCL-client-1.0.3.zip`
+- `MC26.2-PCL-client-1.0.3.zip.sha256`（校验用）
 
 ## 包里有什么
 
@@ -20,7 +20,7 @@ MC26.2-PCL整合包/
   PCL-LICENCE.txt
   .minecraft/
     mods/
-      autominer-1.15.2.jar
+      autominer-1.15.3.jar
       infotools-1.6.2.jar
       fabric-api-0.161.0+26.2.jar
       baritone-api-fabric-1.19.0.jar
@@ -56,7 +56,7 @@ PCL 默认没开版本隔离，`.minecraft\mods` 会直接生效。
 - `M`：自动采矿助手
 - `C`：准星对着箱子/木桶/潜影盒，记录存矿箱
 - `V`：鼠标指着一格 / 准星对着展示框或掉落物，显示物品名、ID、数量、耐久、行情、附近最低卖店、参考价
-- `F7`：开始/结束录制宏
+- `F7`：开始/结束录制宏（箱子/菜单界面打开时也能结束并保存）
 - `F8`：回放宏
 - `Shift+F`：打开服务器菜单（可以用宏录这个组合键）
 
@@ -74,7 +74,7 @@ PCL 默认没开版本隔离，`.minecraft\mods` 会直接生效。
 
 - Minecraft 26.2 / Fabric Loader 0.19.3 / Java 25
 - [PCL 2.14](https://github.com/Meloong-Git/PCL)
-- [autominer 1.15.2](https://github.com/Lgzcoin/mc-auto-miner)
+- [autominer 1.15.3](https://github.com/Lgzcoin/mc-auto-miner)
 - [infotools 1.6.2](https://github.com/Lgzcoin/mc-info-tools)
 - [Fabric API 0.161.0+26.2](https://modrinth.com/mod/fabric-api)
 - [Baritone API 1.19.0](https://github.com/cabaletta/baritone)
