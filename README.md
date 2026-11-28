@@ -6,8 +6,8 @@
 
 到 [Releases](https://github.com/Lgzcoin/mc-26.2-client/releases) 下载：
 
-- `MC26.2-PCL-client-1.0.1.zip`
-- `MC26.2-PCL-client-1.0.1.zip.sha256`（校验用）
+- `MC26.2-PCL-client-1.0.2.zip`
+- `MC26.2-PCL-client-1.0.2.zip.sha256`（校验用）
 
 ## 包里有什么
 
@@ -20,8 +20,8 @@ MC26.2-PCL整合包/
   PCL-LICENCE.txt
   .minecraft/
     mods/
-      autominer-1.15.1.jar
-      infotools-1.6.1.jar
+      autominer-1.15.2.jar
+      infotools-1.6.2.jar
       fabric-api-0.161.0+26.2.jar
       baritone-api-fabric-1.19.0.jar
 ```
@@ -74,8 +74,8 @@ PCL 默认没开版本隔离，`.minecraft\mods` 会直接生效。
 
 - Minecraft 26.2 / Fabric Loader 0.19.3 / Java 25
 - [PCL 2.14](https://github.com/Meloong-Git/PCL)
-- [autominer 1.15.1](https://github.com/Lgzcoin/mc-auto-miner)
-- [infotools 1.6.1](https://github.com/Lgzcoin/mc-info-tools)
+- [autominer 1.15.2](https://github.com/Lgzcoin/mc-auto-miner)
+- [infotools 1.6.2](https://github.com/Lgzcoin/mc-info-tools)
 - [Fabric API 0.161.0+26.2](https://modrinth.com/mod/fabric-api)
 - [Baritone API 1.19.0](https://github.com/cabaletta/baritone)
 
