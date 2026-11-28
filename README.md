@@ -74,8 +74,8 @@ PCL 默认没开版本隔离，`.minecraft\mods` 会直接生效。
 
 - Minecraft 26.2 / Fabric Loader 0.19.3 / Java 25
 - [PCL 2.14](https://github.com/Meloong-Git/PCL)
-- [autominer 1.15.0](https://github.com/Lgzcoin/mc-auto-miner)
-- [infotools 1.6.0](https://github.com/Lgzcoin/mc-info-tools)
+- [autominer 1.15.1](https://github.com/Lgzcoin/mc-auto-miner)
+- [infotools 1.6.1](https://github.com/Lgzcoin/mc-info-tools)
 - [Fabric API 0.161.0+26.2](https://modrinth.com/mod/fabric-api)
 - [Baritone API 1.19.0](https://github.com/cabaletta/baritone)
 
