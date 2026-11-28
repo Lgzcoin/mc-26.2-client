@@ -6,8 +6,8 @@
 
 到 [Releases](https://github.com/Lgzcoin/mc-26.2-client/releases) 下载：
 
-- `MC26.2-PCL-client-1.0.0.zip`
-- `MC26.2-PCL-client-1.0.0.zip.sha256`（校验用）
+- `MC26.2-PCL-client-1.0.1.zip`
+- `MC26.2-PCL-client-1.0.1.zip.sha256`（校验用）
 
 ## 包里有什么
 
@@ -20,8 +20,8 @@ MC26.2-PCL整合包/
   PCL-LICENCE.txt
   .minecraft/
     mods/
-      autominer-1.15.0.jar
-      infotools-1.6.0.jar
+      autominer-1.15.1.jar
+      infotools-1.6.1.jar
       fabric-api-0.161.0+26.2.jar
       baritone-api-fabric-1.19.0.jar
 ```
